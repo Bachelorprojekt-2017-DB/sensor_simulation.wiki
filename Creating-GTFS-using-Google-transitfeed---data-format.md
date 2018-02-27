@@ -1,4 +1,4 @@
-To create GTFS data using the [Google transitfeed library](https://github.com/google/transitfeed), the following minimum of data must be given:
+To create GTFS data using the [Google transitfeed library](https://github.com/google/transitfeed), the following minimum of data must be given in the specified format:
 
 ![GTFS](https://github.com/Bachelorprojekt-2017-DB/sensor_simulation/blob/master/Model/20180227_145143.jpg)
 
