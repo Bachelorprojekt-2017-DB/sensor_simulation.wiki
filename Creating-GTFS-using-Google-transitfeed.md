@@ -1,6 +1,6 @@
 To create GTFS data using the [Google transitfeed library](https://github.com/google/transitfeed), the following minimum of data must be given:
 
-![GTFS](https://drive.google.com/open?id=1drDW1I7LY595AeIoslAO19jwWTs0BZv8)
+![GTFS](https://drive.google.com/file/d/1drDW1I7LY595AeIoslAO19jwWTs0BZv8/view?usp=sharing)
 
 - An Agency is required, including agency_name, agency_url and agency_timezone
 - A list of stops, where each stop has a unique stop_id, a stop_name, stop_lat and stop_lon, where stop_lat and stop_lon must be [WGS 84](https://en.wikipedia.org/wiki/World_Geodetic_System) compliant and stop_lon must be between -180 and 180
